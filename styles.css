@@ -1,0 +1,9 @@
+body, html{
+    background: linear-gradient(to bottom, gray, black);
+    background-position: center;
+    background-attachment: fixed;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+/*Version 1.0.0.1*/
